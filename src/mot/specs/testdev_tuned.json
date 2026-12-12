@@ -1,0 +1,33 @@
+[
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.6
+  },
+  "name": "tt_h0.5_n0.6"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "use_embeddings": false
+  },
+  "name": "bs_noemb"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "bm_ocsort_cmc",
+  "conf": 0.1,
+  "name": "bm_ocsort_cmc_c0.1"
+ }
+]

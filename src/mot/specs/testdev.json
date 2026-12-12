@@ -1,0 +1,62 @@
+[
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "name": "ult_tracktrack_c0.1"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "bm_ocsort_cmc",
+  "conf": 0.1,
+  "name": "bm_ocsort_cmc_c0.1"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "name": "ult_tracktrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_ocsort_cmc",
+  "conf": 0.1,
+  "name": "bm_ocsort_cmc_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "coco_yolo11s_1280",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "coco_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ }
+]

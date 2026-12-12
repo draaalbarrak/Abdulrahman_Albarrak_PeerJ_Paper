@@ -1,0 +1,10 @@
+ultralytics==8.4.87
+torch==2.5.1          # CUDA 12.1 build used in the paper: see https://pytorch.org/get-started/previous-versions/
+opencv-python>=4.10
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pyyaml>=6.0
+lap>=0.5
+boxmot==26.0.0
+trackeval @ git+https://github.com/JonathonLuiten/TrackEval.git

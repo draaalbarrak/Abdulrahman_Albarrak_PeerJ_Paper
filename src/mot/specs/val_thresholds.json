@@ -1,0 +1,115 @@
+[
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.6
+  },
+  "name": "tt_h0.5_n0.6"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.4,
+   "new_track_thresh": 0.5
+  },
+  "name": "tt_h0.4_n0.5"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.3,
+   "new_track_thresh": 0.4
+  },
+  "name": "tt_h0.3_n0.4"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.25,
+   "new_track_thresh": 0.3
+  },
+  "name": "tt_h0.25_n0.3"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.5,
+   "det_thresh": 0.3
+  },
+  "name": "bs_h0.5"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.4,
+   "new_track_thresh": 0.4,
+   "det_thresh": 0.3
+  },
+  "name": "bs_h0.4"
+ },
+ {
+  "dets": "detmot_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.3,
+   "new_track_thresh": 0.3,
+   "det_thresh": 0.3
+  },
+  "name": "bs_h0.3"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.6
+  },
+  "name": "tt_h0.5_n0.6"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.4,
+   "new_track_thresh": 0.5
+  },
+  "name": "tt_h0.4_n0.5"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.3,
+   "new_track_thresh": 0.4
+  },
+  "name": "tt_h0.3_n0.4"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.25,
+   "new_track_thresh": 0.3
+  },
+  "name": "tt_h0.25_n0.3"
+ }
+]

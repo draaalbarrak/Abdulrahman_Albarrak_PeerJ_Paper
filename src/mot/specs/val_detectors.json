@@ -1,0 +1,228 @@
+[
+ {
+  "dets": "detector_yolo11s_960",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "name": "ult_tracktrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1600",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "name": "ult_tracktrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1920",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "name": "ult_tracktrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11n_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "name": "ult_tracktrack_c0.1"
+ },
+ {
+  "dets": "coco_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "name": "ult_tracktrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_960",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1600",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1920",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11n_1280",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "coco_yolo11s_1280",
+  "tracker": "ult_bytetrack",
+  "conf": 0.1,
+  "name": "ult_bytetrack_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.6
+  },
+  "name": "tt_h0.5_n0.6"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.4,
+   "new_track_thresh": 0.5
+  },
+  "name": "tt_h0.4_n0.5"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.3,
+   "new_track_thresh": 0.4
+  },
+  "name": "tt_h0.3_n0.4"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.5,
+   "track_low_thresh": 0.2
+  },
+  "name": "tt_h0.5_n0.5_l0.2"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_buffer": 60
+  },
+  "name": "tt_buf60"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.6,
+   "track_buffer": 60
+  },
+  "name": "tt_h0.5_n0.6_buf60"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "min_track_len": 2
+  },
+  "name": "tt_minlen2"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "ult_tracktrack",
+  "conf": 0.1,
+  "set": {
+   "gmc_method": "none"
+  },
+  "name": "tt_nogmc"
+ },
+ {
+  "dets": "detector_yolo11s_960",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1600",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1920",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "detector_yolo11n_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "coco_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "name": "bm_botsort_reid_c0.1"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.5,
+   "new_track_thresh": 0.5
+  },
+  "name": "bs_h0.5_n0.5"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.4,
+   "new_track_thresh": 0.4
+  },
+  "name": "bs_h0.4_n0.4"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "track_high_thresh": 0.7,
+   "new_track_thresh": 0.7
+  },
+  "name": "bs_h0.7_n0.7"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "max_lost_frames": 60
+  },
+  "name": "bs_lost60"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "min_hits": 1
+  },
+  "name": "bs_minhits1"
+ },
+ {
+  "dets": "detector_yolo11s_1280",
+  "tracker": "bm_botsort",
+  "conf": 0.1,
+  "set": {
+   "use_embeddings": false
+  },
+  "name": "bs_noemb"
+ }
+]

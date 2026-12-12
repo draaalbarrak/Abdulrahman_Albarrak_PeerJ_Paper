@@ -1,0 +1,16 @@
+[
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_bytetrack", "conf": 0.25, "name": "ult_bytetrack_c0.25"},
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_bytetrack", "conf": 0.1, "name": "ult_bytetrack_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_bytetrack_nofuse", "conf": 0.1, "name": "ult_bytetrack_nofuse_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_botsort", "conf": 0.1, "name": "ult_botsort_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_ocsort", "conf": 0.1, "name": "ult_ocsort_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_deepocsort", "conf": 0.1, "name": "ult_deepocsort_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_fasttrack", "conf": 0.1, "name": "ult_fasttrack_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "ult_tracktrack", "conf": 0.1, "name": "ult_tracktrack_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "bm_bytetrack", "conf": 0.1, "name": "bm_bytetrack_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "bm_ocsort", "conf": 0.1, "name": "bm_ocsort_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "bm_ocsort_cmc", "conf": 0.1, "name": "bm_ocsort_cmc_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "bm_botsort", "conf": 0.1, "name": "bm_botsort_reid_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "bm_deepocsort", "conf": 0.1, "name": "bm_deepocsort_reid_c0.1"},
+  {"dets": "detector_yolo11s_1280", "tracker": "bm_boosttrack", "conf": 0.1, "name": "bm_boosttrack_reid_c0.1"}
+]
